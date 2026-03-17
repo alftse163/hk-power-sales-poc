@@ -1,0 +1,13 @@
+year,month,segment,sales_gwh
+2025,1,residential,752
+2025,1,commercial,2093
+2025,1,industrial,208
+2025,2,residential,656
+2025,2,commercial,1915
+2025,2,industrial,216
+2026,1,residential,719
+2026,1,commercial,2201
+2026,1,industrial,224
+2026,2,residential,
+2026,2,commercial,
+2026,2,industrial,
